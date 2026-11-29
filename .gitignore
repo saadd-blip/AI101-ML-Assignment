@@ -1,0 +1,13 @@
+# Data and large model artifacts
+data/
+*.pt
+*.h5
+*.pkl
+
+# Virtual environment
+.venv/
+
+# Jupyter checkpoints and Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
